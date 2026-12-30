@@ -11,7 +11,7 @@
 [![Dataset](https://img.shields.io/badge/Dataset-Stanford%20MURA%20v1.1-8C1515?style=for-the-badge)](https://stanfordmlgroup.github.io/competitions/mura/)
 [![Jupyter](https://img.shields.io/badge/Notebook-Reproducible-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](./bone_fracture_detection.ipynb)
 
-*An end-to-end, reproducible baseline benchmarking 5 classical classifiers on 8,100-dimensional HOG descriptors—complete with ROC analysis, threshold optimization, decision-margin diagnostics, and visual error inspection.*
+*FractureDetect-MURA is a HOG-based classical ML pipeline that detects bone fractures in MURA radiographs, with clean visuals, metrics, ROC/AUC, threshold analysis, and reproducible notebook workflows.*
 
 </div>
 
